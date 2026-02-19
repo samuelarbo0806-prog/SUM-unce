@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.container {
+    max-width: 350px;
+    width: 100%;
+}
+
+.register-box,
+.login-box {
+    background-color: white;
+    border: 1px solid #dbdbdb;
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 10px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.logo {
+    margin-bottom: 30px;
+}
+
+.logo h1 {
+    font-size: 42px;
+    font-weight: 400;
+    background: #28AB4Eff;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    background-color: #fafafa;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #a8a8a8;
+}
+
+.btn-register,
+.btn-login {
+    width: 100%;
+    padding: 8px;
+    background-color: #28AB4Eff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-register:hover,
+.btn-login:hover {
+    background-color: #249a46;
+}
+
+.login-box,
+.signup-box {
+    background-color: white;
+    border: 1px solid #dbdbdb;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    font-size: 14px;
+    border-radius: 10px;
+}
+
+.login-box a,
+.signup-box a {
+    color: #28AB4Eff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.photo-burst {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.photo-burst img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: burst 12s infinite;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.photo-burst img:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.photo-burst img:nth-child(2) {
+    animation-delay: 4s;
+}
+
+.photo-burst img:nth-child(3) {
+    animation-delay: 8s;
+}
+
+@keyframes burst {
+    0% {
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    33% {
+        opacity: 1;
+    }
+
+    43% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+/* Specific for wow.html (login) */
+.separator {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    color: #8e8e8e;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.separator span {
+    padding: 0 15px;
+}
+
+.forgot-password {
+    color: #00376b;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+@media (max-width: 900px) {
+    .main {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .photo-burst {
+        width: 100%;
+        height: 300px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .login-box,
+    .signup-box,
+    .register-box {
+        border: none;
+        background-color: transparent;
+    }
+
+    body {
+        background-color: white;
+    }
+}

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUM</title>
+    <!-- Carga de Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carga de Lucide Icons (Íconos modernos) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body class="bg-metro-light-gray text-metro-dark-gray">
+
+    <!-- 1. Encabezado Principal y Navegación (REESTRUCTURADO) -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+
+            <!-- Logo del Metro de Medellín (Símbolo + Texto) -->
+            <div class="flex items-center space-x-3">
+                <div class="text-3xl text-metro-green">
+                    <i data-lucide="train-front-tunnel"></i>
+                </div>
+                <a href="#hero"
+                    class="text-xl sm:text-2xl font-extrabold text-metro-dark-gray tracking-tight hover:text-metro-green transition">
+                    Sistema de Ubicacion Metro
+                </a>
+            </div>
+
+            <!-- Navegación Principal (Oculta en móviles, visible en MD+) -->
+            <nav class="hidden md:flex flex-grow justify-center space-x-8 lg:space-x-12">
+                <a href="#mapa"
+                    class="text-metro-dark-gray hover:text-metro-green font-medium transition duration-150 py-2">Sistema</a>
+                <a href="#cultura"
+                    class="text-metro-dark-gray hover:text-metro-green font-medium transition duration-150 py-2">Cultura
+                    Metro</a>
+                <a href="#horarios"
+                    class="text-metro-dark-gray hover:text-metro-green font-medium transition duration-150 py-2">Horarios</a>
+            </nav>
+
+            <!-- Botón de "Iniciar Sesión" (Alto Contraste) -->
+
+            <a href="wow.html"
+                class="btn-primary bg-metro-green text-white font-semibold py-2 px-6 rounded-full transition duration-300 ease-in-out">
+                Iniciar Sesión
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section - Imagen Panorámica con Slogan -->
+        <section id="hero" class="relative h-[400px] sm:h-[500px] flex items-center justify-center text-center p-4"
+            style="background: linear-gradient(135deg, #008037 0%, #00a049 100%);">
+            <div class="absolute inset-0 opacity-10 bg-black"></div>
+            <div class="z-10 max-w-4xl mx-auto">
+                <h1 class="text-4xl sm:text-6xl font-black text-white mb-4 leading-tight">
+                    SUM
+                </h1>
+                <p class="text-xl sm:text-2xl text-white/90 font-light">
+                    Tu guía completa del sistema de transporte de la ciudad.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. Sección del Mapa del Sistema -->
+        <section id="mapa" class="py-16 sm:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12">
+                    Sistema de Transporte Integrado
+                </h2>
+
+                <!-- Mapa Gráfico Simplificado (SVG para las líneas) -->
+                <div class="max-w-4xl mx-auto p-6 bg-metro-light-gray rounded-xl shadow-2xl border border-gray-100">
+                    <p class="text-center text-gray-600 mb-6">
+                        Líneas principales en operación.
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-4 text-center">
+                        <!-- Línea A (Azul) -->
+                        <div class="space-y-1">
+                            <div class="w-full h-2 bg-blue-600 rounded-full mx-auto"></div>
+                            <span class="text-sm font-medium">Línea A</span>
+                        </div>
+                        <!-- Línea B (Naranja) -->
+                        <div class="space-y-1">
+                            <div class="w-full h-2 bg-orange-500 rounded-full mx-auto"></div>
+                            <span class="text-sm font-medium">Línea B</span>
+                        </div>
+                        <!-- Línea T (Verde Claro) -->
+                        <div class="space-y-1">
+                            <div class="w-full h-2 bg-lime-500 rounded-full mx-auto"></div>
+                            <span class="text-sm font-medium">Línea T</span>
+                        </div>
+                        <!-- Línea J (Morado) -->
+                        <div class="space-y-1">
+                            <div class="w-full h-2 bg-purple-600 rounded-full mx-auto"></div>
+                            <span class="text-sm font-medium">Línea J</span>
+                        </div>
+                        <!-- Línea K (Amarillo) -->
+                        <div class="space-y-1">
+                            <div class="w-full h-2 bg-yellow-400 rounded-full mx-auto"></div>
+                            <span class="text-sm font-medium">Línea K</span>
+                        </div>
+                        <!-- Línea M (Rojo) -->
+                        <div class="space-y-1">
+                            <div class="w-full h-2 bg-red-600 rounded-full mx-auto"></div>
+                            <span class="text-sm font-medium">Línea M</span>
+                        </div>
+                        <!-- Línea H (Verde oscuro) -->
+                        <div class="space-y-1">
+                            <div class="w-full h-2 bg-green-700 rounded-full mx-auto"></div>
+                            <span class="text-sm font-medium">Línea H</span>
+                        </div>
+                        <!-- Línea P (Gris) -->
+                        <div class="space-y-1">
+                            <div class="w-full h-2 bg-gray-500 rounded-full mx-auto"></div>
+                            <span class="text-sm font-medium">Línea P</span>
+                        </div>
+                    </div>
+
+                    <!-- Simulación de recorrido central (Solo para estética) -->
+                    <div class="mt-8 relative pt-2">
+                        <div class="h-1 bg-gray-300 w-full rounded-full"></div>
+                        <div class="absolute left-0 right-0 top-0 flex justify-between items-center">
+                            <!-- Estaciones de ejemplo -->
+                            <div class="w-4 h-4 bg-blue-600 rounded-full -mt-2.5 shadow-md"></div>
+                            <div class="w-4 h-4 bg-orange-500 rounded-full -mt-2.5 shadow-md"></div>
+                            <div class="w-4 h-4 bg-red-600 rounded-full -mt-2.5 shadow-md"></div>
+                            <div class="w-4 h-4 bg-purple-600 rounded-full -mt-2.5 shadow-md"></div>
+                            <div class="w-4 h-4 bg-blue-600 rounded-full -mt-2.5 shadow-md"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Sección de Reglas y Cultura Metro -->
+        <section id="cultura" class="py-16 sm:py-24 bg-metro-light-gray">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12 text-metro-dark-gray">
+                    Reglas y Cultura Metro
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+                    <!-- Tarjeta 1: Respeto -->
+                    <div
+                        class="card-hover bg-white p-6 rounded-xl shadow-xl transition duration-300 border-b-4 border-metro-green">
+                        <i data-lucide="hand-heart" class="w-8 h-8 text-metro-green mb-3"></i>
+                        <h3 class="text-xl font-semibold mb-2">Respeto</h3>
+                        <p class="text-gray-600">Trata a todos con amabilidad y respeta el espacio de los demás usuarios
+                            y empleados.</p>
+                    </div>
+
+                    <!-- Tarjeta 2: Puntualidad -->
+                    <div
+                        class="card-hover bg-white p-6 rounded-xl shadow-xl transition duration-300 border-b-4 border-metro-green">
+                        <i data-lucide="clock" class="w-8 h-8 text-metro-green mb-3"></i>
+                        <h3 class="text-xl font-semibold mb-2">Puntualidad</h3>
+                        <p class="text-gray-600">Prepárate con tiempo y ayuda a que el servicio fluya de manera
+                            eficiente.</p>
+                    </div>
+
+                    <!-- Tarjeta 3: Cuidado del entorno -->
+                    <div
+                        class="card-hover bg-white p-6 rounded-xl shadow-xl transition duration-300 border-b-4 border-metro-green">
+                        <i data-lucide="leaf" class="w-8 h-8 text-metro-green mb-3"></i>
+                        <h3 class="text-xl font-semibold mb-2">Cuidado del Entorno</h3>
+                        <p class="text-gray-600">Mantén limpias las estaciones, vagones y zonas aledañas. Cuida la
+                            infraestructura.</p>
+                    </div>
+
+                    <!-- Tarjeta 4: Silencio en los vagones -->
+                    <div
+                        class="card-hover bg-white p-6 rounded-xl shadow-xl transition duration-300 border-b-4 border-metro-green">
+                        <i data-lucide="volume-x" class="w-8 h-8 text-metro-green mb-3"></i>
+                        <h3 class="text-xl font-semibold mb-2">Silencio</h3>
+                        <p class="text-gray-600">Evita ruidos altos y mantén tus conversaciones en voz baja. Piensa en
+                            los demás.</p>
+                    </div>
+
+                    <!-- Tarjeta 5: No comer -->
+                    <div
+                        class="card-hover bg-white p-6 rounded-xl shadow-xl transition duration-300 border-b-4 border-metro-green">
+                        <i data-lucide="utensils-crossed" class="w-8 h-8 text-metro-green mb-3"></i>
+                        <h3 class="text-xl font-semibold mb-2">No Comer</h3>
+                        <p class="text-gray-600">Procura no consumir alimentos ni bebidas dentro del sistema de
+                            transporte.</p>
+                    </div>
+
+                    <!-- Tarjeta 6: No fumar -->
+                    <div
+                        class="card-hover bg-white p-6 rounded-xl shadow-xl transition duration-300 border-b-4 border-metro-green">
+                        <i data-lucide="smoke-off" class="w-8 h-8 text-metro-green mb-3"></i>
+                        <h3 class="text-xl font-semibold mb-2">No Fumar</h3>
+                        <p class="text-gray-600">Está prohibido el uso de cigarrillos o vapeadores en todas las
+                            instalaciones.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Sección de Horarios de Operación (ACTUALIZADA) -->
+        <section id="horarios" class="py-16 sm:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-6 text-metro-green">
+                    Horarios de Operación
+                </h2>
+                <p class="text-center text-gray-600 mb-12">
+                    Los horarios pueden variar ligeramente, pero generalmente son:
+                </p>
+
+                <!-- Tabla de Horarios Elegante y Responsiva (RECREADA) -->
+                <div class="overflow-x-auto rounded-xl shadow-2xl border border-gray-100">
+                    <table class="min-w-full bg-white border-collapse">
+                        <thead>
+                            <tr class="bg-metro-green text-white text-left text-sm uppercase">
+                                <th class="py-4 px-6 font-semibold rounded-tl-xl w-1/4">Días</th>
+                                <th class="py-4 px-6 font-semibold w-2/5">Líneas</th>
+                                <th class="py-4 px-6 font-semibold">Horario de Servicio</th>
+                                <th class="py-4 px-6 font-semibold rounded-tr-xl">Horario de Fin</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Lunes a Sábados -->
+                            <tr class="border-b border-gray-100 hover:bg-gray-50 transition duration-150">
+                                <td class="py-4 px-6 font-bold text-metro-green">Lunes a Sábados</td>
+                                <td class="py-4 px-6">A, B, T-A, H, J, K, M, O, P, 1, 2</td>
+                                <td class="py-4 px-6">4:30 a.m.</td>
+                                <td class="py-4 px-6">11:00 p.m.</td>
+                            </tr>
+                            <!-- Domingos y Festivos (Grupos A, B, T-A, O, 1, 2) -->
+                            <tr class="border-b border-gray-100 hover:bg-gray-50 transition duration-150">
+                                <td class="py-4 px-6 font-bold text-metro-green">Domingos y Festivos</td>
+                                <td class="py-4 px-6">A, B, T-A, O, 1, 2</td>
+                                <td class="py-4 px-6">5:00 a.m.</td>
+                                <td class="py-4 px-6">10:00 p.m.</td>
+                            </tr>
+                            <!-- Domingos y Festivos (Línea K) -->
+                            <tr class="border-b border-gray-100 hover:bg-gray-50 transition duration-150">
+                                <td class="py-4 px-6 font-bold text-metro-green">Domingos y Festivos</td>
+                                <td class="py-4 px-6">K</td>
+                                <td class="py-4 px-6">8:30 a.m.</td>
+                                <td class="py-4 px-6">10:00 p.m.</td>
+                            </tr>
+                            <!-- Domingos y Festivos (Líneas H, J, M, P) -->
+                            <tr class="hover:bg-gray-50 transition duration-150">
+                                <td class="py-4 px-6 font-bold text-metro-green">Domingos y Festivos</td>
+                                <td class="py-4 px-6">H, J, M, P</td>
+                                <td class="py-4 px-6">9:00 a.m.</td>
+                                <td class="py-4 px-6">10:00 p.m.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-center text-sm text-gray-500 mt-6">
+                    *Horarios sujetos a cambios por condiciones operacionales o eventos especiales. Consulta siempre las
+                    fuentes oficiales del Metro.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. Pie de Página -->
+    <footer class="bg-metro-dark-gray text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+
+                <!-- Columna 1: Contacto -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-b border-metro-green pb-2 inline-block">Contacto</h4>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><i data-lucide="mail" class="w-4 h-4 inline-block mr-2"></i> info@metrodemedellin.gov.co
+                        </li>
+                        <li><i data-lucide="phone" class="w-4 h-4 inline-block mr-2"></i> Línea de Atención: (604) 444
+                            9555</li>
+                        <li><i data-lucide="map-pin" class="w-4 h-4 inline-block mr-2"></i> Sede principal: Medellín,
+                            Colombia</li>
+                    </ul>
+                </div>
+
+                <!-- Columna 2: Redes Sociales -->
+                <div class="md:text-center">
+                    <h4 class="text-lg font-bold mb-4 border-b border-metro-green pb-2 inline-block">Síguenos</h4>
+                    <div class="flex justify-center md:justify-center space-x-4 mt-2">
+                        <a href="https://www.instagram.com/metrodemedellin/"
+                            class="text-green-300 hover:text-metro-green transition duration-300"><i
+                                data-lucide="instagram" class="w-6 h-6"></i></a>
+                        <a href="https://x.com/metrodemedellin"
+                            class="text-green-300 hover:text-metro-green transition duration-300"><i
+                                data-lucide="twitter" class="w-6 h-6"></i></a>
+                        <a href="https://www.facebook.com/metrodemedellin/"
+                            class="text-green-300 hover:text-metro-green transition duration-300"><i
+                                data-lucide="facebook" class="w-6 h-6"></i></a>
+                        <a href="https://www.youtube.com/@metrodemedellin/videos"
+                            class="text-green-300 hover:text-metro-green transition duration-300"><i
+                                data-lucide="youtube" class="w-6 h-6"></i></a>
+                    </div>
+                </div>
+
+                <!-- Columna 3: Legal -->
+                <div class="md:text-right">
+                    <h4 class="text-lg font-bold mb-4 border-b border-metro-green pb-2 inline-block">Legal</h4>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a href="#" class="hover:text-metro-green">Términos y Condiciones</a></li>
+                        <li><a href="#" class="hover:text-metro-green">Política de Privacidad</a></li>
+                        <li><a href="#" class="hover:text-metro-green">Transparencia</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center mt-10 border-t border-gray-700 pt-6">
+                <p class="text-sm text-gray-400">© 2025 Sistema de Ubicacion Metro. Todos los derechos reservados. |
+                    Desarrollado por JJSS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para inicializar los íconos de Lucide. -->
+    <script src="../js/script.js" defer></script>
+</body>
+
+</html>

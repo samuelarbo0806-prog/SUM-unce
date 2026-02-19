@@ -1,0 +1,29 @@
+/* Configuración de color principal del Metro: Verde Esmeralda */
+:root {
+    --metro-green: #008037;
+}
+
+/* Estilos personalizados para animaciones y scroll suave */
+html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Efecto hover suave para tarjetas y botones */
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Estilo para el botón principal de Iniciar Sesión */
+.btn-primary {
+    background-color: green;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -2px rgba(0, 0, 0, 0.08);
+}
+/* Color de fondo: Verde Metro. Color de hover: Verde más oscuro. */
+.btn-primary:hover {
+    background-color: #00662c; /* Tono más oscuro de verde */
+    transform: scale(1.03);
+    box-shadow: 0 6px 8px -1px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.1);
+}
